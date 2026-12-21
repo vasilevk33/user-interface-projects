@@ -4,6 +4,6 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig(({ command }) => ({
   // GitHub Pages serves this project at /<repo-name>/project-3/, so assets need that base path in production.
-  base: command === 'build' ? '/user-interface-cs-5167/project-3/' : '/',
+  base: command === 'build' ? '/user-interface-projects/project-3/' : '/',
   plugins: [svelte()],
 }))
