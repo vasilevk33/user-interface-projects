@@ -252,7 +252,7 @@ Watch our demo video on YouTube: [Craigslist Redesign Demo](https://youtu.be/mR0
 [⬆️ Back to Table of Contents](#project-2-craigslist-redesign)
 
 ## Link to Repo and Hosted Application
-[GitHub Repo](https://github.com/Dan-Nassirharand/user-interface-cs-5167/tree/main/project-2)  
-[Hosted App](https://dan-nassirharand.github.io/user-interface-cs-5167/project-2/)  
+[GitHub Repo](https://github.com/vasilevk33/user-interface-projects/tree/main/project-2)  
+[Hosted App](https://vasilevk33.github.io/user-interface-projects/project-2/)  
 
 [⬆️ Back to Table of Contents](#project-2-craigslist-redesign)
