@@ -10,7 +10,7 @@ on:
     paths:
       - "project-2/newCraigslist/**"
       - "project-3/myAlgorithm/**"
-      - ".github/workflows/deploy-pages.yml"
+      - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
 permissions:
