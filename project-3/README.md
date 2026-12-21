@@ -173,7 +173,7 @@ OpenAI Codex drafted the editor instructions, updated the implementation overvie
 [⬆️ Back to Table of Contents](#project-3-my-algorithm)
 
 ## Link to Repo and Hosted Application
-[GitHub Repo](https://github.com/Dan-Nassirharand/user-interface-cs-5167/tree/main/project-3)  
-[Hosted Application](https://dan-nassirharand.github.io/user-interface-cs-5167/project-3/)
+[GitHub Repo](https://github.com/vasilevk33/user-interface-projects/tree/main/project-3)  
+[Hosted Application](https://vasilevk33.github.io/user-interface-projects/project-3/)
 
 [⬆️ Back to Table of Contents](#project-3-my-algorithm)
